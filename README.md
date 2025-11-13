@@ -4,6 +4,8 @@
 
 This project demonstrates how to use Pixi's multi-environment feature to manage conflicting dependencies between `cooltools` and `hicexplorer` in a single workspace.
 
+I created it because I did not find ressources on this exact problem I had. So this is documentation for me and maybe useful to someone with similar problems. Dependecy problems are pretty common in python, but even more annoying in the bioinformatics ecosystem, because a lot of code comes with a publication and has to 'publication ready' and not production ready. So best practices in SE are not the focus of such project - also they tend to be badly maintained. There is noone to blame for this, but anyhow this leads quite often to cryptic dependecy problems which are then resolved by installing a quadrillion conda envs that somehow also do not work most of the time. This repo just demonstrates a quite straight forward way on how solve to such dependecy conflicts for packages in a single project without having to create a plethora of conda envs. Cooltools and HicExplorer are not compatible and therefore will always lead to a dependecy conflict. You can try to setup a project with boith of them, if tou are interested in the details. Pixi offers a nice way to solve this. 
+
 ## Problem Overview
 
 `cooltools` and `hicexplorer` are bioinformatics tools with incompatible dependency requirements:
